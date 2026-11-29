@@ -583,3 +583,8 @@ integrations:
     url: "https://seercraft.io/docs/basecamp"
     image: extras/seercraft.png
     category: 6
+  - title: "OverlayQA"
+    description: "Export UI bug reports to Basecamp to-dos with screenshots and CSS values. Completing, reopening or archiving a to-do, and its comments, sync back."
+    url: "https://overlayqa.com/integrations/basecamp/"
+    image: extras/overlayqa.png
+    category: 5
