@@ -583,3 +583,8 @@ integrations:
     url: "https://seercraft.io/docs/basecamp"
     image: extras/seercraft.png
     category: 6
+  - title: "StalkChain Research"
+    description: "Find on-chain research in Basecamp Chat. Ask for the latest articles or search for a topic and get up to three links in the conversation."
+    url: "https://data.stalkchain.com/docs/guides/basecamp"
+    image: extras/stalkchain-research.png
+    category: 3
