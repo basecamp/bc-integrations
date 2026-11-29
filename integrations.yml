@@ -28,6 +28,11 @@ categories:
     slug: dev-tools
 
 integrations:
+  - title: "Lexicon SEO"
+    description: "Lexicon SEO posts audit alerts to a Basecamp project Chat: changes in AI search visibility, new technical SEO issues and score drops, each linked to the report."
+    url: "https://lexiconseo.com/integrations/basecamp/"
+    image: extras/lexicon-seo.png
+    category: 6
   - title: "GSC Wizard"
     description: "Get Google Search Console SEO alerts in a Basecamp project Chat: traffic drops, pages that left the index and algorithm updates, with the numbers and a link."
     url: "https://www.gscwizard.com/docs/basecamp.html"
