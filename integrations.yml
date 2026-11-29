@@ -585,6 +585,6 @@ integrations:
     category: 6
   - title: "ReplyKit for Basecamp"
     description: "Save, search, and personalize reusable replies inside Basecamp messages and comments. Chrome extension with a free plan and one-time Pro upgrade."
-    url: "https://replykit.christopherdundy.workers.dev/"
+    url: "https://replykit.flagshiplms.com/"
     image: extras/replykit.png
     category: 1
