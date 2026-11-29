@@ -583,3 +583,8 @@ integrations:
     url: "https://seercraft.io/docs/basecamp"
     image: extras/seercraft.png
     category: 6
+  - title: "Hourbun"
+    description: "Track time right from Basecamp to-dos and Card Table cards, then turn logged hours into client invoices with the free Hourbun browser extension."
+    url: "https://hourbun.com/integrations/basecamp"
+    image: extras/hourbun.png
+    category: 2
