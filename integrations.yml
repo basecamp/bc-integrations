@@ -583,3 +583,8 @@ integrations:
     url: "https://seercraft.io/docs/basecamp"
     image: extras/seercraft.png
     category: 6
+  - title: "Crossly"
+    description: "Crossly posts your sales, offers, delists and inventory alerts to a Basecamp Chat, so your team sees every marketplace order the moment it happens."
+    url: "https://crossly.net/guides/basecamp"
+    image: extras/crossly.png
+    category: 3
