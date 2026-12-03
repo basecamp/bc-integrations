@@ -583,3 +583,8 @@ integrations:
     url: "https://seercraft.io/docs/basecamp"
     image: extras/seercraft.png
     category: 6
+  - title: "Shuttio"
+    description: "Move projects, to-dos, comments and files into Basecamp from Asana, Trello, ClickUp, Jira and other tools. Free sample run first, then the full move."
+    url: "https://www.shuttio.com/to/basecamp"
+    image: extras/shuttio.png
+    category: 3
