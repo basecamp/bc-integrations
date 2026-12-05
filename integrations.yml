@@ -28,6 +28,11 @@ categories:
     slug: dev-tools
 
 integrations:
+  - title: "Argorant"
+    description: "Post cold email replies and interested leads from Argorant to the Campfire or Message Board of a Basecamp project you choose."
+    url: "https://argorant.com/integrations/basecamp"
+    image: extras/argorant.png
+    category: 6
   - title: "GSC Wizard"
     description: "Get Google Search Console SEO alerts in a Basecamp project Chat: traffic drops, pages that left the index and algorithm updates, with the numbers and a link."
     url: "https://www.gscwizard.com/docs/basecamp.html"
