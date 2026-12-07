@@ -583,3 +583,8 @@ integrations:
     url: "https://seercraft.io/docs/basecamp"
     image: extras/seercraft.png
     category: 6
+  - title: "Margin"
+    description: "Get a line in a Basecamp project's Chat when a Margin post is published or fails, or when someone comments on a design your team and AI agent are making."
+    url: "https://margin.design/basecamp"
+    image: extras/margin.png
+    category: 6
