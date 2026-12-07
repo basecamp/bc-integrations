@@ -28,6 +28,11 @@ categories:
     slug: dev-tools
 
 integrations:
+  - title: "Chatporch"
+    description: "AI chat for your website. Each lead it captures becomes a to-do in the Basecamp list you pick, with contact details and the chat. Works with Basecamp Free."
+    url: "https://www.chatporch.com/docs/integrations/basecamp/?utm_source=basecamp&utm_medium=directory&utm_campaign=extras"
+    image: extras/chatporch.png
+    category: 7
   - title: "GSC Wizard"
     description: "Get Google Search Console SEO alerts in a Basecamp project Chat: traffic drops, pages that left the index and algorithm updates, with the numbers and a link."
     url: "https://www.gscwizard.com/docs/basecamp.html"
