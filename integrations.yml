@@ -28,6 +28,11 @@ categories:
     slug: dev-tools
 
 integrations:
+  - title: "Mented"
+    description: "Check any website for what AI search and AI agents need, then add each fix to a Basecamp to-do list with the steps to do it."
+    url: "https://trymented.com/docs/apps/basecamp"
+    image: extras/mented.png
+    category: 6
   - title: "GSC Wizard"
     description: "Get Google Search Console SEO alerts in a Basecamp project Chat: traffic drops, pages that left the index and algorithm updates, with the numbers and a link."
     url: "https://www.gscwizard.com/docs/basecamp.html"
