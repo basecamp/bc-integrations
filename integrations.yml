@@ -583,3 +583,8 @@ integrations:
     url: "https://seercraft.io/docs/basecamp"
     image: extras/seercraft.png
     category: 6
+  - title: "Fuxux"
+    description: "Schedule social posts to 14 networks and get a line in your Basecamp project's Campfire each time one publishes or fails, with the reason."
+    url: "https://www.fuxux.com/basecamp"
+    image: extras/fuxux.png
+    category: 6
