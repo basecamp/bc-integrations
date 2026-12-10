@@ -583,3 +583,8 @@ integrations:
     url: "https://seercraft.io/docs/basecamp"
     image: extras/seercraft.png
     category: 6
+  - title: "Elaichi"
+    description: "Connect ChatGPT, Claude or Cursor to Basecamp. Each person's AI does only what they're allowed to, and every action is logged."
+    url: "https://elaichi.ai/connectors/basecamp/"
+    image: extras/elaichi.png
+    category: 1
