@@ -583,3 +583,8 @@ integrations:
     url: "https://seercraft.io/docs/basecamp"
     image: extras/seercraft.png
     category: 6
+  - title: "Helmate"
+    description: "Construction job file on the phone. Push Helmate notes into a Basecamp project message board or to-do list."
+    url: "https://helmate.ai/en/integrations/basecamp"
+    image: extras/helmate.png
+    category: 1
