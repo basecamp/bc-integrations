@@ -28,6 +28,11 @@ categories:
     slug: dev-tools
 
 integrations:
+  - title: "BulkPublish"
+    description: "Move a card into your ready column on a Basecamp card table and BulkPublish prepares a social post from it, with its images and due date."
+    url: "https://help.bulkpublish.com/hc/bulkpublish/articles/share-from-basecamp"
+    image: extras/bulkpublish.png
+    category: 6
   - title: "GSC Wizard"
     description: "Get Google Search Console SEO alerts in a Basecamp project Chat: traffic drops, pages that left the index and algorithm updates, with the numbers and a link."
     url: "https://www.gscwizard.com/docs/basecamp.html"
