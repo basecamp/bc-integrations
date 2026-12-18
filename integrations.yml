@@ -583,3 +583,8 @@ integrations:
     url: "https://seercraft.io/docs/basecamp"
     image: extras/seercraft.png
     category: 6
+  - title: "PolarRank"
+    description: "Share a PolarRank article title and review link in a Basecamp chat after previewing the message on your computer."
+    url: "https://polarrank.ai/docs/basecamp"
+    image: extras/polarrank.png
+    category: 6
