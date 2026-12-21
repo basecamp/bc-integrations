@@ -668,3 +668,8 @@ integrations:
     url: "https://replykit.flagshiplms.com/"
     image: extras/replykit.png
     category: 1
+  - title: "DoneThat"
+    description: "Automatic time tracking with no timer: links your recorded work to your assigned to-dos and logs the time on each one when you submit your day."
+    url: "https://donethat.ai/integrations/basecamp"
+    image: extras/donethat.png
+    category: 2
