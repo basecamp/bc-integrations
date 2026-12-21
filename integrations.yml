@@ -623,3 +623,8 @@ integrations:
     url: "https://margin.design/basecamp"
     image: extras/margin.png
     category: 6
+  - title: "Mented"
+    description: "Check any website for what AI search and AI agents need, then add each fix to a Basecamp to-do list with the steps to do it."
+    url: "https://trymented.com/docs/apps/basecamp"
+    image: extras/mented.png
+    category: 6
