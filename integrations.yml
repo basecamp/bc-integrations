@@ -588,3 +588,38 @@ integrations:
     url: "https://seercraft.io/docs/basecamp"
     image: extras/seercraft.png
     category: 6
+  - title: "SpecStream"
+    description: "The live web data engine. Send a finished SpecStream list to a Basecamp project as a to-do list, one to-do per row with its values and source pages."
+    url: "https://api.specstream.ai/integrations/basecamp"
+    image: extras/specstream.png
+    category: 6
+  - title: "PatchMySEO"
+    description: "Get alerts in a project's chat when ChatGPT, Gemini or Perplexity stops or starts naming your brand, plus a Monday AI visibility summary."
+    url: "https://patchmyseo.com/integrations/basecamp"
+    image: extras/patchmyseo.png
+    category: 6
+  - title: "StalkChain Research"
+    description: "Find on-chain research in Basecamp Chat. Ask for the latest articles or search for a topic and get up to three links in the conversation."
+    url: "https://data.stalkchain.com/docs/guides/basecamp"
+    image: extras/stalkchain-research.png
+    category: 3
+  - title: "Hourbun"
+    description: "Track time right from Basecamp to-dos and Card Table cards, then turn logged hours into client invoices with the free Hourbun browser extension."
+    url: "https://hourbun.com/integrations/basecamp"
+    image: extras/hourbun.png
+    category: 2
+  - title: "Lexicon SEO"
+    description: "Lexicon SEO posts audit alerts to a Basecamp project Chat: changes in AI search visibility, new technical SEO issues and score drops, each linked to the report."
+    url: "https://lexiconseo.com/integrations/basecamp/"
+    image: extras/lexicon-seo.png
+    category: 6
+  - title: "OverlayQA"
+    description: "Export UI bug reports to Basecamp to-dos with screenshots and CSS values. Completing, reopening or archiving a to-do, and its comments, sync back."
+    url: "https://overlayqa.com/integrations/basecamp/"
+    image: extras/overlayqa.png
+    category: 5
+  - title: "Margin"
+    description: "Get a line in a Basecamp project's Chat when a Margin post is published or fails, or when someone comments on a design your team and AI agent are making."
+    url: "https://margin.design/basecamp"
+    image: extras/margin.png
+    category: 6
