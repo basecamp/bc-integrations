@@ -28,11 +28,21 @@ categories:
     slug: dev-tools
 
 integrations:
+  - title: "Chatporch"
+    description: "AI chat for your website. Each lead it captures becomes a to-do in the Basecamp list you pick, with contact details and the chat. Works with Basecamp Free."
+    url: "https://www.chatporch.com/docs/integrations/basecamp/?utm_source=basecamp&utm_medium=directory&utm_campaign=extras"
+    image: extras/chatporch.png
+    category: 7
   - title: "GSC Wizard"
     description: "Get Google Search Console SEO alerts in a Basecamp project Chat: traffic drops, pages that left the index and algorithm updates, with the numbers and a link."
     url: "https://www.gscwizard.com/docs/basecamp.html"
     image: extras/gsc-wizard.png
     category: 6
+  - title: "feedback.tools"
+    description: "Turn customer feedback into Basecamp to-dos with source context, then close feedback tasks when the work is completed."
+    url: "https://feedback.tools/integrations/basecamp"
+    image: extras/feedback-tools.png
+    category: 7
   - title: "CSV File Tools"
     description: "Export the first page of Basecamp projects to CSV, up to 100 records. Review and edit a local copy without changing Basecamp."
     url: "https://csvfile.tools/integrations/basecamp"
@@ -583,6 +593,81 @@ integrations:
     url: "https://seercraft.io/docs/basecamp"
     image: extras/seercraft.png
     category: 6
+  - title: "SpecStream"
+    description: "The live web data engine. Send a finished SpecStream list to a Basecamp project as a to-do list, one to-do per row with its values and source pages."
+    url: "https://api.specstream.ai/integrations/basecamp"
+    image: extras/specstream.png
+    category: 6
+  - title: "PatchMySEO"
+    description: "Get alerts in a project's chat when ChatGPT, Gemini or Perplexity stops or starts naming your brand, plus a Monday AI visibility summary."
+    url: "https://patchmyseo.com/integrations/basecamp"
+    image: extras/patchmyseo.png
+    category: 6
+  - title: "StalkChain Research"
+    description: "Find on-chain research in Basecamp Chat. Ask for the latest articles or search for a topic and get up to three links in the conversation."
+    url: "https://data.stalkchain.com/docs/guides/basecamp"
+    image: extras/stalkchain-research.png
+    category: 3
+  - title: "Hourbun"
+    description: "Track time right from Basecamp to-dos and Card Table cards, then turn logged hours into client invoices with the free Hourbun browser extension."
+    url: "https://hourbun.com/integrations/basecamp"
+    image: extras/hourbun.png
+    category: 2
+  - title: "Lexicon SEO"
+    description: "Lexicon SEO posts audit alerts to a Basecamp project Chat: changes in AI search visibility, new technical SEO issues and score drops, each linked to the report."
+    url: "https://lexiconseo.com/integrations/basecamp/"
+    image: extras/lexicon-seo.png
+    category: 6
+  - title: "OverlayQA"
+    description: "Export UI bug reports to Basecamp to-dos with screenshots and CSS values. Completing, reopening or archiving a to-do, and its comments, sync back."
+    url: "https://overlayqa.com/integrations/basecamp/"
+    image: extras/overlayqa.png
+    category: 5
+  - title: "Margin"
+    description: "Get a line in a Basecamp project's Chat when a Margin post is published or fails, or when someone comments on a design your team and AI agent are making."
+    url: "https://margin.design/basecamp"
+    image: extras/margin.png
+    category: 6
+  - title: "Mented"
+    description: "Check any website for what AI search and AI agents need, then add each fix to a Basecamp to-do list with the steps to do it."
+    url: "https://trymented.com/docs/apps/basecamp"
+    image: extras/mented.png
+    category: 6
+  - title: "Fuxux"
+    description: "Schedule social posts to 14 networks and get a line in your Basecamp project's Campfire each time one publishes or fails, with the reason."
+    url: "https://www.fuxux.com/basecamp"
+    image: extras/fuxux.png
+    category: 6
+  - title: "Helmate"
+    description: "Construction job file on the phone. Push Helmate notes into a Basecamp project message board or to-do list."
+    url: "https://helmate.ai/en/integrations/basecamp"
+    image: extras/helmate.png
+    category: 1
+  - title: "BulkPublish"
+    description: "Move a card into your ready column on a Basecamp card table and BulkPublish prepares a social post from it, with its images and due date."
+    url: "https://help.bulkpublish.com/hc/bulkpublish/articles/share-from-basecamp"
+    image: extras/bulkpublish.png
+    category: 6
+  - title: "LucideSEO"
+    description: "Get LucideSEO updates in a Basecamp project Chat: new drafts to review, pages that go live, publishing problems and pages slipping in search."
+    url: "https://lucideseo.com/docs/basecamp/"
+    image: extras/lucideseo.png
+    category: 6
+  - title: "Miru"
+    description: "Say goodbye to feedback chaos. Visually annotate websites or files. Smooth sync with Basecamp's to-do list."
+    url: "https://www.usemiru.io/integrations/basecamp"
+    image: extras/miru.png
+    category: 6
+  - title: "Viktor"
+    description: "Ask Viktor in Slack or Teams to add to-dos, comment on work and summarize Basecamp projects. Changes wait for your approval when your workspace asks for it."
+    url: "https://viktor.com/integrations/basecamp?utm_source=basecamp&utm_medium=marketplace&utm_campaign=basecamp_extras"
+    image: extras/viktor.png
+    category: 1
+  - title: "ReplyKit for Basecamp"
+    description: "Save, search, and personalize reusable replies inside Basecamp messages and comments. Chrome extension with a free plan and one-time Pro upgrade."
+    url: "https://replykit.flagshiplms.com/"
+    image: extras/replykit.png
+    category: 1
   - title: "DoneThat"
     description: "Automatic time tracking with no timer: links your recorded work to your assigned to-dos and logs the time on each one when you submit your day."
     url: "https://donethat.ai/integrations/basecamp"
