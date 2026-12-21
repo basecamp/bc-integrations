@@ -583,3 +583,8 @@ integrations:
     url: "https://seercraft.io/docs/basecamp"
     image: extras/seercraft.png
     category: 6
+  - title: "Rewuu Feedback Forms"
+    description: "Rewuu Feedback Forms is AI customer feedback software. Put a feedback form link in a Basecamp message or comment and read the answers in Rewuu."
+    url: "https://rewuu.com/integrations/basecamp"
+    image: extras/rewuu.png
+    category: 7
