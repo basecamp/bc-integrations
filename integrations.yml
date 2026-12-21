@@ -643,3 +643,8 @@ integrations:
     url: "https://help.bulkpublish.com/hc/bulkpublish/articles/share-from-basecamp"
     image: extras/bulkpublish.png
     category: 6
+  - title: "LucideSEO"
+    description: "Get LucideSEO updates in a Basecamp project Chat: new drafts to review, pages that go live, publishing problems and pages slipping in search."
+    url: "https://lucideseo.com/docs/basecamp/"
+    image: extras/lucideseo.png
+    category: 6
