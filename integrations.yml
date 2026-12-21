@@ -638,3 +638,8 @@ integrations:
     url: "https://helmate.ai/en/integrations/basecamp"
     image: extras/helmate.png
     category: 1
+  - title: "BulkPublish"
+    description: "Move a card into your ready column on a Basecamp card table and BulkPublish prepares a social post from it, with its images and due date."
+    url: "https://help.bulkpublish.com/hc/bulkpublish/articles/share-from-basecamp"
+    image: extras/bulkpublish.png
+    category: 6
