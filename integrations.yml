@@ -28,6 +28,11 @@ categories:
     slug: dev-tools
 
 integrations:
+  - title: "Briefcove"
+    description: "Client portal showing live project status, invoices and sign-offs. Statement of work milestones can become to-dos in the Basecamp list you pick."
+    url: "https://briefcove.io/integrations/basecamp/"
+    image: extras/briefcove.png
+    category: 8
   - title: "Chatporch"
     description: "AI chat for your website. Each lead it captures becomes a to-do in the Basecamp list you pick, with contact details and the chat. Works with Basecamp Free."
     url: "https://www.chatporch.com/docs/integrations/basecamp/?utm_source=basecamp&utm_medium=directory&utm_campaign=extras"
