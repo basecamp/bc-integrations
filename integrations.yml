@@ -678,3 +678,8 @@ integrations:
     url: "https://meet-cedric.com/integrations/basecamp"
     image: extras/cedric.png
     category: 1
+  - title: "Floor Plan Drawer"
+    description: "Share a numbered SVG floor plan and a room schedule in Basecamp Docs & Files. Check room sizes in meters and feet before publishing."
+    url: "https://floorplandrawer.com/integrations/basecamp"
+    image: extras/floorplandrawer.png
+    category: 6
