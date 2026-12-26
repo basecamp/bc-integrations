@@ -678,3 +678,8 @@ integrations:
     url: "https://meet-cedric.com/integrations/basecamp"
     image: extras/cedric.png
     category: 1
+  - title: "ReceiptEdit"
+    description: "Free receipt maker and invoice generator. Connect a Basecamp chatbot and post receipts and invoices to a project Chat with the total and a PDF link."
+    url: "https://receiptedit.com/developers/basecamp"
+    image: extras/receiptedit.png
+    category: 2
