@@ -678,3 +678,8 @@ integrations:
     url: "https://meet-cedric.com/integrations/basecamp"
     image: extras/cedric.png
     category: 1
+  - title: "ArabyBot"
+    description: "A customer writes on WhatsApp, Instagram or Messenger. ArabyBot's AI agent asks for the name, request and contact, then posts one line in a project Chat."
+    url: "https://arabybot.com/integrations/basecamp?lang=en"
+    image: extras/arabybot.png
+    category: 7
