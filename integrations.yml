@@ -678,3 +678,8 @@ integrations:
     url: "https://meet-cedric.com/integrations/basecamp"
     image: extras/cedric.png
     category: 1
+  - title: "ArabyHost Domain Check"
+    description: "Ask about a domain in any project Chat: the day it ends, its registrar and name servers, and whether MX, SPF and DMARC are set. Free, English or Arabic."
+    url: "https://arabyhost.com/en/guides/domain-expiry-monitoring/#in-basecamp"
+    image: extras/arabyhost.png
+    category: 5
