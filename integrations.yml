@@ -678,3 +678,8 @@ integrations:
     url: "https://meet-cedric.com/integrations/basecamp"
     image: extras/cedric.png
     category: 1
+  - title: "Kipwise Agent"
+    description: "Ask in Slack or Teams what's overdue, add to-dos and cards, post messages and log time in Basecamp. Every change waits for your approval."
+    url: "https://kipwise.com/integrations/basecamp-agent"
+    image: extras/kipwise-agent.png
+    category: 1
