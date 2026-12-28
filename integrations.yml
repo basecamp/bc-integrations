@@ -28,6 +28,11 @@ categories:
     slug: dev-tools
 
 integrations:
+  - title: "ExpressNumber"
+    description: "Every text and call to your ExpressNumber phone numbers becomes a to-do in the project you pick, with who it was, what they wrote and when."
+    url: "https://www.expressnumber.com/help/basecamp"
+    image: extras/expressnumber.png
+    category: 7
   - title: "Chatporch"
     description: "AI chat for your website. Each lead it captures becomes a to-do in the Basecamp list you pick, with contact details and the chat. Works with Basecamp Free."
     url: "https://www.chatporch.com/docs/integrations/basecamp/?utm_source=basecamp&utm_medium=directory&utm_campaign=extras"
