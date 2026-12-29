@@ -678,3 +678,8 @@ integrations:
     url: "https://meet-cedric.com/integrations/basecamp"
     image: extras/cedric.png
     category: 1
+  - title: "Automatio"
+    description: "Ask an AI agent about your Basecamp projects in plain words: sum up long conversations, add and assign to-dos, set due dates and move cards."
+    url: "https://automatio.ai/docs/integrations/basecamp"
+    image: extras/automatio.png
+    category: 1
