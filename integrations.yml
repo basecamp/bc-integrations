@@ -28,6 +28,11 @@ categories:
     slug: dev-tools
 
 integrations:
+  - title: "Smarfle"
+    description: "Scheduling and invoicing for home service businesses. Each confirmed job becomes a to-do in the Basecamp list you pick and is checked off when it's done."
+    url: "https://www.smarfle.com/docs/basecamp?utm_source=basecamp&utm_medium=directory&utm_campaign=extras"
+    image: extras/smarfle.png
+    category: 3
   - title: "Chatporch"
     description: "AI chat for your website. Each lead it captures becomes a to-do in the Basecamp list you pick, with contact details and the chat. Works with Basecamp Free."
     url: "https://www.chatporch.com/docs/integrations/basecamp/?utm_source=basecamp&utm_medium=directory&utm_campaign=extras"
