@@ -1,6 +1,6 @@
 #!/usr/bin/env ruby
-# Checks integrations.yml and icons/ against the listing rules in the README.
-# Uses only Ruby's standard library so it runs anywhere Ruby does.
+# Checks integrations.yml and icons/ against the listing rules in the README, and scans the git history for secrets.
+# Needs only Ruby's standard library and gitleaks, which bin/setup installs.
 
 require "yaml"
 require "uri"
@@ -159,5 +159,9 @@ else
   problems.each { |where, problem| puts "✗ #{where}: #{problem}" }
   puts
   puts "#{problems.size} #{problems.size == 1 ? "problem" : "problems"} found. The rules are in README.md."
-  exit 1
 end
+
+history_clean = system("gitleaks", "git", "--no-banner", "--redact", "--verbose", "--log-opts=--diff-merges=first-parent HEAD", chdir: ROOT)
+puts history_clean ? "✓ the git history has no secrets" : "✗ gitleaks found a secret in the git history, or couldn't run"
+
+exit 1 unless problems.empty? && history_clean
