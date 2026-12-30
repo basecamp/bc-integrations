@@ -1,0 +1,9 @@
+#!/bin/bash
+set -e
+
+if ! command -v mise >/dev/null 2>&1; then
+  echo "mise not found. Install: https://mise.jdx.dev/getting-started.html"
+  exit 1
+fi
+
+mise install
