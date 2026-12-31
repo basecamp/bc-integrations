@@ -28,6 +28,11 @@ categories:
     slug: dev-tools
 
 integrations:
+  - title: "Elec Training Course Date Alerts"
+    description: "Get Elec Training's next electrical course dates in a Basecamp project Chat, with a link to each course. For contractors and employers who book staff training."
+    url: "https://elec.training/basecamp-course-date-alerts/"
+    image: extras/elec-training.png
+    category: 3
   - title: "Chatporch"
     description: "AI chat for your website. Each lead it captures becomes a to-do in the Basecamp list you pick, with contact details and the chat. Works with Basecamp Free."
     url: "https://www.chatporch.com/docs/integrations/basecamp/?utm_source=basecamp&utm_medium=directory&utm_campaign=extras"
