@@ -678,3 +678,8 @@ integrations:
     url: "https://meet-cedric.com/integrations/basecamp"
     image: extras/cedric.png
     category: 1
+  - title: "CallTutor"
+    description: "Voice notes and audio files in Basecamp, transcribed automatically. The text shows up as a comment, with credit card numbers left out."
+    url: "https://www.calltutor.com/basecamp"
+    image: extras/calltutor.png
+    category: 7
