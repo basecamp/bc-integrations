@@ -678,3 +678,8 @@ integrations:
     url: "https://meet-cedric.com/integrations/basecamp"
     image: extras/cedric.png
     category: 1
+  - title: "Crossly"
+    description: "Crossly posts your sales, offers, delists and inventory alerts to a Basecamp Chat, so your team sees every marketplace order the moment it happens."
+    url: "https://crossly.net/guides/basecamp"
+    image: extras/crossly.png
+    category: 3
